@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CloudWise
 
 ## Project overview
@@ -119,3 +120,6 @@ Evaluators can use the app without a login. Anyone with a scenario URL can view 
 ## Declaration
 
 I used OpenAI Codex to assist with implementation, tests, documentation, and deployment. [Complete the individual-work and event-window declaration before submitting.]
+=======
+# cloudwise-hackathon
+>>>>>>> 3d2ec5b83237b8228c7275e65cc7d55e25d75d39
