@@ -5,7 +5,7 @@
 
 | | |
 | --- | --- |
-| Student | [Enter your full name] |
+| Student | Shreya Jaiswal |
 | Roll number | 2500320101118 |
 | Hackathon problem | 2 · CloudWise |
 | Summary | Compare cloud costs, simulate traffic-driven scaling, and share workload scenarios. |
